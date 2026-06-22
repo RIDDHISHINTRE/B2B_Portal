@@ -112,13 +112,8 @@ export default function UserDashboard() {
         {/* HEADER */}
         <header className="sticky top-0 w-full z-30 bg-white/80 backdrop-blur-md px-10 py-6 flex justify-between items-center">
 
-<<<<<<< HEAD
           <h2 className="font-['Syne'] text-2xl font-extrabold text-[#1B2A5E]">
             {business ? "Manage Your Business" : "Browse Services"}
-=======
-          <h2 className="font-['Bricolage_Grotesque'] text-2xl font-extrabold text-[#1B2A5E]">
-            Browse Services
->>>>>>> 787f85d9a103a0cb7ea32862f6c0627c27a36de0
           </h2>
 
           <div className="flex items-center gap-6">

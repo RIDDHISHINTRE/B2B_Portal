@@ -51,7 +51,6 @@ export default function Businesses() {
 
   return (
     <div className="p-8 min-h-full">
-<<<<<<< HEAD
       {loading ? (
         <div className="flex justify-center items-center h-64">
           <div className="text-primary">Loading...</div>
@@ -75,25 +74,6 @@ export default function Businesses() {
                     {stat.delta}
                   </p>
                 </div>
-=======
-      {/* Stat Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
-        {[
-          { label: 'Total Businesses', value: '1,402', delta: '+12%', up: true, icon: 'store', color: 'text-blue-600 bg-blue-50' },
-          { label: 'Total Revenue', value: '$1.2M', delta: '+8.4%', up: true, icon: 'payments', color: 'text-[#1DB887] bg-[#1DB887]/10' },
-          { label: 'Active Shops', value: '1,108', delta: 'Stable', up: null, icon: 'storefront', color: 'text-orange-600 bg-orange-50' },
-        ].map((stat) => (
-          <div key={stat.label} className="bg-surface-container-lowest rounded-[20px] p-6 shadow-[0_12px_40px_rgba(27,42,94,0.08)] border border-primary/5 flex justify-between items-start">
-            <div>
-              <p className="text-[10px] uppercase tracking-widest font-black text-primary/40 mb-2">{stat.label}</p>
-              <h3 className="font-mono text-2xl font-black text-primary">{stat.value}</h3>
-              <p className={`text-xs font-bold mt-2 flex items-center gap-1 ${stat.up === true ? 'text-[#1DB887]' : stat.up === false ? 'text-red-500' : 'text-primary/40'}`}>
-                {stat.up === true && <span className="material-symbols-outlined text-[14px]">trending_up</span>}
-                {stat.up === false && <span className="material-symbols-outlined text-[14px]">trending_down</span>}
-                {stat.delta}
-              </p>
-            </div>
->>>>>>> 787f85d9a103a0cb7ea32862f6c0627c27a36de0
             <div className={`p-2.5 rounded-xl ${stat.color}`}>
               <span className="material-symbols-outlined text-[22px]">{stat.icon}</span>
             </div>
@@ -159,15 +139,9 @@ export default function Businesses() {
           <div className="p-7 bg-[#0F1A3D] rounded-t-[20px]">
             <div className="flex justify-between items-start mb-4">
               <div className="flex items-center gap-4">
-<<<<<<< HEAD
                 <div className="w-16 h-16 rounded-2xl bg-[#1DB887]/20 flex items-center justify-center font-['Syne'] text-2xl font-black text-[#1DB887]">{selected?.initials}</div>
                 <div>
                   <h2 className="font-['Syne'] text-xl font-black text-white">{selected?.name}</h2>
-=======
-                <div className="w-16 h-16 rounded-2xl bg-[#1DB887]/20 flex items-center justify-center font-['Bricolage_Grotesque'] text-2xl font-black text-[#1DB887]">{selected.initials}</div>
-                <div>
-                  <h2 className="font-['Bricolage_Grotesque'] text-xl font-black text-white">{selected.name}</h2>
->>>>>>> 787f85d9a103a0cb7ea32862f6c0627c27a36de0
                   <div className="flex items-center gap-1.5 mt-1">
                     <span className="material-symbols-outlined text-[14px] text-[#1DB887]">location_on</span>
                     <p className="text-xs text-white/50">{selected?.location}</p>
